@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://corp.oup.com/oxford-word-of-the-year-2026-press-kit",
+      "title": "Oxford — Word of the Year 2026 press kit (def. 'post-literate')",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 2,
+      "url": "https://corp.oup.com/news/shortlist-unveiled-for-oxford-word-of-the-year-2026",
+      "title": "Oxford — Shortlist unveiled (17 Nov 2026)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 3,
+      "url": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026",
+      "title": "Oxford — Slopaganda wins OWORD 2026 (1 Dec 2026)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 4,
+      "url": "https://www.penguinrandomhouse.com/books/829140/the-new-dark-ages-by-james-marriott",
+      "title": "Marriott — The New Dark Ages (Doubleday, 2026)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 5,
+      "url": "https://jmarriott.substack.com/p/the-dawn-of-the-post-literate-society-aa1",
+      "title": "Marriott — 'The dawn of the post-literate society' (Substack)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 6,
+      "url": "https://theconversation.com/why-banning-ai-in-the-classroom-will-not-be-enough-to-remedy-poor-reading-skills-in-a-post-literary-society-292326",
+      "title": "The Conversation — 'post-literary society' (22 Sep 2026)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 7,
+      "url": "http://www.thedailystar.net/slow-reads/wisdom/news/end-reading-post-literate-society-the-making-4257976",
+      "title": "The Daily Star — 'Post-Literate Society: The Future of Reading'",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 8,
+      "url": "https://en.wikipedia.org/wiki/Post-literacy",
+      "title": "Wikipedia — Post-literacy",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 9,
+      "url": "https://www.sup.org/books/media-studies/reader-bot/excerpt/introduction",
+      "title": "Naomi Baron — Reader Bot (Stanford UP)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 10,
+      "url": "https://ila.onlinelibrary.wiley.com/doi/10.1002/rrq.591",
+      "title": "Kalantzis — Literacy in the Time of AI (Reading Research Quarterly, 2025)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 11,
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html",
+      "title": "OECD — PISA 2025 press release (8 Sep 2026)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 12,
+      "url": "https://ccllss.substack.com/p/are-we-entering-a-post-reading-society",
+      "title": "CCLLSS — 'Are We Entering a Post-Reading Society?'",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 13,
+      "url": "https://thenoosphere.substack.com/p/why-youre-better-off-reading-a-book",
+      "title": "The Noosphere — 'Why You're Better Off Reading a Book Than Learning AI'",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 14,
+      "url": "https://arxiv.org/abs/2607.27547",
+      "title": "AI Literacy: An Exercise in Power-Knowledge (arXiv preprint)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 15,
+      "url": "https://arxiv.org/abs/2605.26010",
+      "title": "The Illusion of Competence: Self-Perceived Digital Literacy (arXiv preprint)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 16,
+      "url": "https://journals.sagepub.com/doi/10.1177/13548565221148105",
+      "title": "Colette Gordon — Reading literature in/against the digital age (2023)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 17,
+      "url": "https://swarthmorephoenix.com/2026/12/03/post-literacy-is-imminent-but-not-inevitable",
+      "title": "The Phoenix (Swarthmore) — 'Post-Literacy is Imminent but Not Inevitable' (3 Dec 2026)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 18,
+      "url": "https://bigthink.com/books/the-new-literary-dark-ages",
+      "title": "Big Think — 'Reading habits for the new literary dark ages'",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 19,
+      "url": "https://oecd.org/content/dam/oecd/en/publications/reports/2026/09/pisa-2025-results-volume-i-country-notes_88d1164e/indonesia_20c83120/9c880f8a-en.pdf",
+      "title": "OECD — PISA 2025 Indonesia country note",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 20,
+      "url": "http://edukasi.kompas.com/read/2026/09/09/073201171/hasil-pisa-indonesia-2025-skor-literasi-membaca-dan-sains-meningkat",
+      "title": "Kompas — Hasil PISA Indonesia 2025 (membaca 365, rk 74)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 21,
+      "url": "https://www.metrotvnews.com/read/kWDCzBZ6-skor-tingkat-kegemaran-membaca-indonesia-54-80-ini-data-lengkap-tiap-provinsi",
+      "title": "MetroTV/BPS — Tingkat Kegemaran Membaca Indonesia 54,80",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 22,
+      "url": "https://www.cnbcindonesia.com/research/20250602110318-128-637719/pelajar-ri-malas-ke-perpustakaan-cuma-senang-baca-buku-ini",
+      "title": "CNBC/Susenas MSBP 2024 — 44,56% siswa ke perpustakaan",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 23,
+      "url": "https://www.goodstats.id/article/benarkah-minat-baca-siswa-ri-rendah-IMtTL",
+      "title": "GoodStats — 1 dari 5 orang rutin baca harian (2025)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 24,
+      "url": "https://informasi.com/teknologi/infrms-26773/pemerintah-batasi-penggunaan-ai-seperti-chatgpt-bagi-siswa-sd-sma-ini-alasannya",
+      "title": "informasi.com — SKB 7 Menteri, pernyataan Pratikno (12 Mar 2026)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 25,
+      "url": "https://tirto.id/penggunaan-ai-di-dunia-pendidikan-makin-marak-dan-merata-gZax",
+      "title": "Tirto & Jakpat — 86,21% pelajar pakai AI untuk tugas",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 26,
+      "url": "https://arxiv.org/abs/2609.28140",
+      "title": "Koberda — Training Mathematicians in the Age of AI (arXiv preprint)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 27,
+      "url": "https://e-journal.unair.ac.id/BRPKM/article/download/90239/38704/536554",
+      "title": "Lyndardi, Ryanto & Yusrina — Cognitive Load, Ego Depletion, dan Epistemic Agency (N=36, d=1.62)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 28,
+      "url": "http://journal-gehu.com/index.php/gehu/article/download/1131/1273/10799",
+      "title": "UIN STS Jambi — Efek ChatGPT vs Gemini pada 'malas berpikir' siswa PAI",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 29,
+      "url": "https://doi.org/10.58218/jes.v4i1.2692",
+      "title": "Yudiernawati, Wicaksono & Wahyuni (2026) — Cognitive Offloading bisa dikendalikan via desain pembelajaran (Malang)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 30,
+      "url": "https://doi.org/10.30605/jsgp.8.3.2025.6738",
+      "title": "Maghfiroh & Widhiastuti (UNNES) — offloading tidak signifikan menurunkan berpikir kritis (N=121)",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": 31,
+      "url": "http://ejournal.tsb.ac.id/index.php/jpm/article/view/4252",
+      "title": "TSB — Cognitive Offloading GAI & Working Memory (scoping review, 10 artikel)",
+      "accessed": "2026-12-10"
+    }
+  ]
+}
